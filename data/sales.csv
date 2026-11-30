@@ -1,0 +1,287 @@
+date,region,rep,product,units,revenue
+2026-11-01,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-01,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-01,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-01,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-01,Dammam,Khalid,Chatbot Setup,2,5000
+2026-11-01,Dammam,Khalid,AI Training Seat,7,2800
+2026-11-01,Dammam,Khalid,Automation Package,1,6000
+2026-11-01,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-01,Dubai,Sara,AI Training Seat,12,4800
+2026-11-01,Dubai,Sara,Automation Package,1,6000
+2026-11-01,Amman,Omar,AI Training Seat,5,2000
+2026-11-02,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-02,Riyadh,Fahad,AI Training Seat,12,4800
+2026-11-02,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-02,Jeddah,Noura,Automation Package,1,6000
+2026-11-02,Dammam,Khalid,Chatbot Setup,1,2500
+2026-11-02,Dammam,Khalid,AI Training Seat,7,2800
+2026-11-02,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-02,Dubai,Sara,AI Training Seat,12,4800
+2026-11-02,Amman,Omar,Chatbot Setup,2,5000
+2026-11-02,Amman,Omar,AI Training Seat,4,1600
+2026-11-02,Amman,Omar,Automation Package,1,6000
+2026-11-03,Riyadh,Fahad,Chatbot Setup,1,2500
+2026-11-03,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-03,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-03,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-03,Jeddah,Noura,Automation Package,1,6000
+2026-11-03,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-03,Dubai,Sara,Chatbot Setup,3,7500
+2026-11-03,Dubai,Sara,AI Training Seat,11,4400
+2026-11-03,Dubai,Sara,Automation Package,1,6000
+2026-11-03,Amman,Omar,Chatbot Setup,1,2500
+2026-11-03,Amman,Omar,AI Training Seat,2,800
+2026-11-04,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-04,Riyadh,Fahad,AI Training Seat,12,4800
+2026-11-04,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-04,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-04,Jeddah,Noura,Automation Package,1,6000
+2026-11-04,Dammam,Khalid,AI Training Seat,4,1600
+2026-11-04,Dammam,Khalid,Automation Package,1,6000
+2026-11-04,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-04,Dubai,Sara,AI Training Seat,13,5200
+2026-11-04,Dubai,Sara,Automation Package,2,12000
+2026-11-04,Amman,Omar,Chatbot Setup,1,2500
+2026-11-04,Amman,Omar,AI Training Seat,4,1600
+2026-11-05,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-05,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-05,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-05,Dammam,Khalid,Chatbot Setup,2,5000
+2026-11-05,Dammam,Khalid,AI Training Seat,4,1600
+2026-11-05,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-05,Dubai,Sara,AI Training Seat,14,5600
+2026-11-05,Dubai,Sara,Automation Package,1,6000
+2026-11-05,Amman,Omar,AI Training Seat,1,400
+2026-11-06,Riyadh,Fahad,Chatbot Setup,1,2500
+2026-11-06,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-06,Riyadh,Fahad,Automation Package,2,12000
+2026-11-06,Jeddah,Noura,Chatbot Setup,3,7500
+2026-11-06,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-06,Dammam,Khalid,Chatbot Setup,1,2500
+2026-11-06,Dammam,Khalid,AI Training Seat,8,3200
+2026-11-06,Dammam,Khalid,Automation Package,1,6000
+2026-11-06,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-06,Dubai,Sara,AI Training Seat,13,5200
+2026-11-06,Amman,Omar,Chatbot Setup,2,5000
+2026-11-06,Amman,Omar,AI Training Seat,5,2000
+2026-11-07,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-07,Riyadh,Fahad,Automation Package,1,6000
+2026-11-07,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-07,Jeddah,Noura,Automation Package,1,6000
+2026-11-07,Dammam,Khalid,AI Training Seat,8,3200
+2026-11-07,Dammam,Khalid,Automation Package,1,6000
+2026-11-07,Dubai,Sara,Chatbot Setup,1,2500
+2026-11-07,Dubai,Sara,AI Training Seat,12,4800
+2026-11-07,Dubai,Sara,Automation Package,1,6000
+2026-11-07,Amman,Omar,AI Training Seat,5,2000
+2026-11-08,Riyadh,Fahad,Chatbot Setup,1,2500
+2026-11-08,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-08,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-08,Jeddah,Noura,Automation Package,2,12000
+2026-11-08,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-08,Dubai,Sara,Chatbot Setup,1,2500
+2026-11-08,Dubai,Sara,AI Training Seat,12,4800
+2026-11-08,Dubai,Sara,Automation Package,2,12000
+2026-11-08,Amman,Omar,AI Training Seat,5,2000
+2026-11-09,Riyadh,Fahad,Chatbot Setup,1,2500
+2026-11-09,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-09,Riyadh,Fahad,Automation Package,2,12000
+2026-11-09,Jeddah,Noura,Chatbot Setup,2,5000
+2026-11-09,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-09,Dammam,Khalid,Chatbot Setup,1,2500
+2026-11-09,Dammam,Khalid,AI Training Seat,7,2800
+2026-11-09,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-09,Dubai,Sara,AI Training Seat,13,5200
+2026-11-09,Amman,Omar,Chatbot Setup,1,2500
+2026-11-09,Amman,Omar,AI Training Seat,4,1600
+2026-11-09,Amman,Omar,Automation Package,2,12000
+2026-11-10,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-10,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-10,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-10,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-10,Dammam,Khalid,Chatbot Setup,1,2500
+2026-11-10,Dammam,Khalid,AI Training Seat,8,3200
+2026-11-10,Dubai,Sara,AI Training Seat,12,4800
+2026-11-10,Dubai,Sara,Automation Package,1,6000
+2026-11-10,Amman,Omar,AI Training Seat,3,1200
+2026-11-10,Amman,Omar,Automation Package,1,6000
+2026-11-11,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-11,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-11,Riyadh,Fahad,Automation Package,3,18000
+2026-11-11,Jeddah,Noura,Chatbot Setup,2,5000
+2026-11-11,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-11,Dammam,Khalid,AI Training Seat,6,2400
+2026-11-11,Dubai,Sara,Chatbot Setup,1,2500
+2026-11-11,Dubai,Sara,AI Training Seat,13,5200
+2026-11-11,Amman,Omar,AI Training Seat,5,2000
+2026-11-11,Amman,Omar,Automation Package,1,6000
+2026-11-12,Riyadh,Fahad,Chatbot Setup,4,10000
+2026-11-12,Riyadh,Fahad,AI Training Seat,12,4800
+2026-11-12,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-12,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-12,Jeddah,Noura,Automation Package,2,12000
+2026-11-12,Dammam,Khalid,AI Training Seat,7,2800
+2026-11-12,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-12,Dubai,Sara,AI Training Seat,10,4000
+2026-11-12,Dubai,Sara,Automation Package,1,6000
+2026-11-12,Amman,Omar,Chatbot Setup,2,5000
+2026-11-12,Amman,Omar,AI Training Seat,3,1200
+2026-11-13,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-13,Riyadh,Fahad,AI Training Seat,14,5600
+2026-11-13,Jeddah,Noura,Chatbot Setup,3,7500
+2026-11-13,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-13,Dammam,Khalid,Chatbot Setup,4,10000
+2026-11-13,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-13,Dammam,Khalid,Automation Package,1,6000
+2026-11-13,Dubai,Sara,Chatbot Setup,1,2500
+2026-11-13,Dubai,Sara,AI Training Seat,12,4800
+2026-11-13,Dubai,Sara,Automation Package,1,6000
+2026-11-13,Amman,Omar,AI Training Seat,4,1600
+2026-11-14,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-14,Jeddah,Noura,AI Training Seat,8,3200
+2026-11-14,Jeddah,Noura,Automation Package,2,12000
+2026-11-14,Dammam,Khalid,Chatbot Setup,1,2500
+2026-11-14,Dammam,Khalid,AI Training Seat,8,3200
+2026-11-14,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-14,Dubai,Sara,AI Training Seat,11,4400
+2026-11-14,Dubai,Sara,Automation Package,1,6000
+2026-11-14,Amman,Omar,Chatbot Setup,2,5000
+2026-11-14,Amman,Omar,AI Training Seat,3,1200
+2026-11-14,Amman,Omar,Automation Package,2,12000
+2026-11-15,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-15,Riyadh,Fahad,AI Training Seat,14,5600
+2026-11-15,Jeddah,Noura,Chatbot Setup,3,7500
+2026-11-15,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-15,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-15,Dubai,Sara,AI Training Seat,13,5200
+2026-11-15,Dubai,Sara,Automation Package,2,12000
+2026-11-15,Amman,Omar,Chatbot Setup,2,5000
+2026-11-15,Amman,Omar,AI Training Seat,3,1200
+2026-11-16,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-16,Riyadh,Fahad,AI Training Seat,14,5600
+2026-11-16,Riyadh,Fahad,Automation Package,1,6000
+2026-11-16,Jeddah,Noura,Chatbot Setup,3,7500
+2026-11-16,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-16,Dammam,Khalid,AI Training Seat,2,800
+2026-11-16,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-16,Dubai,Sara,AI Training Seat,11,4400
+2026-11-16,Amman,Omar,Chatbot Setup,1,2500
+2026-11-16,Amman,Omar,AI Training Seat,4,1600
+2026-11-16,Amman,Omar,Automation Package,1,6000
+2026-11-17,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-17,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-17,Riyadh,Fahad,Automation Package,2,12000
+2026-11-17,Jeddah,Noura,Chatbot Setup,3,7500
+2026-11-17,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-17,Jeddah,Noura,Automation Package,1,6000
+2026-11-17,Dammam,Khalid,AI Training Seat,3,1200
+2026-11-17,Dubai,Sara,Chatbot Setup,3,7500
+2026-11-17,Dubai,Sara,AI Training Seat,11,4400
+2026-11-17,Amman,Omar,AI Training Seat,4,1600
+2026-11-18,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-18,Riyadh,Fahad,AI Training Seat,16,6400
+2026-11-18,Riyadh,Fahad,Automation Package,1,6000
+2026-11-18,Jeddah,Noura,Chatbot Setup,2,5000
+2026-11-18,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-18,Dammam,Khalid,AI Training Seat,4,1600
+2026-11-18,Dubai,Sara,AI Training Seat,11,4400
+2026-11-18,Dubai,Sara,Automation Package,2,12000
+2026-11-18,Amman,Omar,Chatbot Setup,1,2500
+2026-11-18,Amman,Omar,AI Training Seat,4,1600
+2026-11-18,Amman,Omar,Automation Package,1,6000
+2026-11-19,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-19,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-19,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-19,Dammam,Khalid,AI Training Seat,3,1200
+2026-11-19,Dubai,Sara,Chatbot Setup,1,2500
+2026-11-19,Dubai,Sara,AI Training Seat,11,4400
+2026-11-19,Dubai,Sara,Automation Package,1,6000
+2026-11-19,Amman,Omar,AI Training Seat,4,1600
+2026-11-20,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-20,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-20,Jeddah,Noura,Automation Package,1,6000
+2026-11-20,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-20,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-20,Dubai,Sara,AI Training Seat,12,4800
+2026-11-20,Dubai,Sara,Automation Package,2,12000
+2026-11-20,Amman,Omar,Chatbot Setup,1,2500
+2026-11-20,Amman,Omar,AI Training Seat,4,1600
+2026-11-21,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-21,Riyadh,Fahad,AI Training Seat,16,6400
+2026-11-21,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-21,Jeddah,Noura,AI Training Seat,12,4800
+2026-11-21,Dammam,Khalid,AI Training Seat,7,2800
+2026-11-21,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-21,Dubai,Sara,AI Training Seat,14,5600
+2026-11-21,Amman,Omar,Chatbot Setup,1,2500
+2026-11-21,Amman,Omar,AI Training Seat,5,2000
+2026-11-22,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-22,Riyadh,Fahad,AI Training Seat,14,5600
+2026-11-22,Riyadh,Fahad,Automation Package,1,6000
+2026-11-22,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-22,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-22,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-22,Dubai,Sara,AI Training Seat,11,4400
+2026-11-22,Dubai,Sara,Automation Package,4,24000
+2026-11-22,Amman,Omar,Chatbot Setup,2,5000
+2026-11-22,Amman,Omar,AI Training Seat,4,1600
+2026-11-23,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-23,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-23,Riyadh,Fahad,Automation Package,2,12000
+2026-11-23,Jeddah,Noura,Chatbot Setup,2,5000
+2026-11-23,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-23,Jeddah,Noura,Automation Package,1,6000
+2026-11-23,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-23,Dubai,Sara,Chatbot Setup,1,2500
+2026-11-23,Dubai,Sara,AI Training Seat,14,5600
+2026-11-23,Dubai,Sara,Automation Package,3,18000
+2026-11-23,Amman,Omar,AI Training Seat,3,1200
+2026-11-24,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-24,Riyadh,Fahad,AI Training Seat,13,5200
+2026-11-24,Jeddah,Noura,Chatbot Setup,4,10000
+2026-11-24,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-24,Dammam,Khalid,AI Training Seat,6,2400
+2026-11-24,Dubai,Sara,Chatbot Setup,4,10000
+2026-11-24,Dubai,Sara,AI Training Seat,13,5200
+2026-11-24,Amman,Omar,AI Training Seat,1,400
+2026-11-25,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-25,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-25,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-25,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-25,Jeddah,Noura,Automation Package,1,6000
+2026-11-25,Dammam,Khalid,AI Training Seat,4,1600
+2026-11-25,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-25,Dubai,Sara,AI Training Seat,12,4800
+2026-11-25,Amman,Omar,AI Training Seat,4,1600
+2026-11-26,Riyadh,Fahad,Chatbot Setup,2,5000
+2026-11-26,Riyadh,Fahad,AI Training Seat,14,5600
+2026-11-26,Riyadh,Fahad,Automation Package,1,6000
+2026-11-26,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-26,Jeddah,Noura,AI Training Seat,9,3600
+2026-11-26,Jeddah,Noura,Automation Package,1,6000
+2026-11-26,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-26,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-26,Dubai,Sara,AI Training Seat,11,4400
+2026-11-26,Amman,Omar,AI Training Seat,3,1200
+2026-11-26,Amman,Omar,Automation Package,1,6000
+2026-11-27,Riyadh,Fahad,Chatbot Setup,1,2500
+2026-11-27,Riyadh,Fahad,AI Training Seat,11,4400
+2026-11-27,Jeddah,Noura,Chatbot Setup,3,7500
+2026-11-27,Jeddah,Noura,AI Training Seat,10,4000
+2026-11-27,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-27,Dubai,Sara,Chatbot Setup,2,5000
+2026-11-27,Dubai,Sara,AI Training Seat,14,5600
+2026-11-27,Dubai,Sara,Automation Package,1,6000
+2026-11-27,Amman,Omar,AI Training Seat,4,1600
+2026-11-27,Amman,Omar,Automation Package,2,12000
+2026-11-28,Riyadh,Fahad,Chatbot Setup,3,7500
+2026-11-28,Riyadh,Fahad,AI Training Seat,15,6000
+2026-11-28,Jeddah,Noura,Chatbot Setup,1,2500
+2026-11-28,Jeddah,Noura,AI Training Seat,11,4400
+2026-11-28,Dammam,Khalid,AI Training Seat,5,2000
+2026-11-28,Dubai,Sara,Chatbot Setup,1,2500
+2026-11-28,Dubai,Sara,AI Training Seat,15,6000
+2026-11-28,Dubai,Sara,Automation Package,2,12000
+2026-11-28,Amman,Omar,AI Training Seat,4,1600
+2026-11-28,Amman,Omar,Automation Package,3,18000
