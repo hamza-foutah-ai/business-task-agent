@@ -1,0 +1,12 @@
+Mode: demo
+Goal: Prepare November's sales vs target report as Excel, open follow-up tasks for every region below target, and draft a short summary for the Sales Director.
+
+→ compare_to_target()  {"regions": [{"region": "Dammam", "revenue": 123700, "target": 230000, "achieved_pct": 53.
+→ create_excel_report(filename='monthly_sales_report.xlsx', title='November Sales vs Target', rows=[{'Region': 'Dammam', 'Revenue)  {"saved": "monthly_sales_report.xlsx", "rows": 5}
+→ add_task(owner='Dammam sales lead', task='Recovery plan for Dammam: 53., due='2026-12-03', priority='high')  {"added": "Recovery plan for Dammam: 53.8% of target, gap 106,300 SAR", "owner": "Dammam s
+→ add_task(owner='Riyadh sales lead', task='Recovery plan for Riyadh: 92., due='2026-12-03', priority='medium')  {"added": "Recovery plan for Riyadh: 92.5% of target, gap 31,300 SAR", "owner": "Riyadh sa
+→ draft_message(to='Sales Director', subject='November sales vs target', body='Hi,\n\nNovember results by re)  {"drafted_for": "Sales Director"}
+
+Done. Built monthly_sales_report.xlsx, opened 2 follow-up task(s) and drafted a summary for the Sales Director. Best region: Amman (162.8%). Needs attention: Dammam (53.8%).
+
+Files in output/: monthly report, tasks.csv, outbox.md
