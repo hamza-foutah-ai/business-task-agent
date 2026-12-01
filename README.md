@@ -4,6 +4,8 @@ An AI agent that does routine operations work end to end: it **reads the company
 
 It uses **Claude tool use**: the model decides which tool to call next, the code runs the tool, and the real result goes back to the model. Numbers always come from the data, never from the model's imagination.
 
+**Demo video (1 min):** [watch one sentence turn into an Excel report, follow-up tasks and a director briefing](docs/business-task-agent-demo.mp4)
+
 ## Example
 
 ```
